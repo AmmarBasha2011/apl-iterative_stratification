@@ -1,20 +1,20 @@
 {
-  "name": "iterative_stratification",
-  "package": "iterative-stratification",
-  "version": "1.0.0",
-  "title": "مكتبة iterative_stratification — مكتبة iterstrat للغة APL للغة APL",
-  "description": "مكتبة iterstrat للغة APL. كلمات عربية للغة APL تلف حزمة iterstrat.",
-  "entry": "iterative_stratification_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iterative-stratification"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iterative_stratification"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iterative_stratification"
+ "name": "iterative_stratification",
+ "package": "iterative-stratification",
+ "version": "1.0.0",
+ "title": "مكتبة iterative_stratification للغة APL",
+ "description": "مكتبة iterstrat للغة APL. كلمات عربية للغة APL تلف حزمة iterstrat.",
+ "entry": "iterative_stratification_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iterative-stratification"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iterative_stratification"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iterative_stratification"
 }
