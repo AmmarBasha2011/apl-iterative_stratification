@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة iterative_stratification للغة APL
 
 مكتبة iterstrat للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `iterstrat`.
